@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1794920654 source:c:\users\user\desktop\primage2\primage2\main.cpp
+	<cstdio>
+	<cstdlib>
+	<cmath>
+	<vector>
+	<GL/freeglut.h>
+	<GL/glu.h>
+	<jpeglib.h>
+
